@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+
+# Virtual envs
+.venv/
+venv/
+.env/
+
+# Logs
+*.log
+logs/
+
+# Data and artifacts
+*.npz
+*.npy
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.onnx
+*.pb
+*.tflite
+
+# Images and videos (generated)
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+*.gif
+*.mp4
+*.avi
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Datasets and outputs
+/data/
+output/
+outputs/
+results/
+
+# Coverage / test
+.coverage
+.pytest_cache/
+
+# Misc
+*.tmp
+*.swp
